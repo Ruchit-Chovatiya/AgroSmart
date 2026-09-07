@@ -1,0 +1,315 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #263b2a;
+
+    /* Overall farming background */
+    background:
+        linear-gradient(rgba(240, 248, 235, 0.92),
+        rgba(240, 248, 235, 0.92)),
+        url("https://images.unsplash.com/photo-1500382017468-9049fed747ef");
+
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+/* =========================
+   HEADER & NAVIGATION
+   ========================= */
+
+header {
+    background: rgba(20, 83, 45, 0.95);
+    padding: 18px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: white;
+    font-size: 26px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c8e6a0;
+}
+
+
+/* =========================
+   HERO SECTION
+   ========================= */
+
+.hero {
+    min-height: 550px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 60px 10%;
+
+    /* Your generated farming image */
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.35),
+            rgba(255, 255, 255, 0.35)
+        ),
+        url("hero-bg.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #14532d;
+}
+
+.hero article {
+    max-width: 800px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+    color: #14532d;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #234d32;
+}
+
+
+/* =========================
+   BUTTON
+   ========================= */
+
+.button {
+    display: inline-block;
+    padding: 14px 30px;
+
+    background: #8bcf50;
+    color: #143d20;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    border-radius: 30px;
+
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #2e7d32;
+    color: white;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =========================
+   GENERAL SECTIONS
+   ========================= */
+
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 34px;
+    color: #1b5e20;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   ARTICLE CARDS
+   ========================= */
+
+article {
+    background: rgba(255, 255, 255, 0.95);
+
+    padding: 28px;
+    margin: 20px auto;
+
+    max-width: 800px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+article:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+article h3 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+
+/* =========================
+   ABOUT SECTION
+   ========================= */
+
+#about {
+    background: rgba(232, 245, 224, 0.9);
+}
+
+
+/* =========================
+   SOLUTIONS SECTION
+   ========================= */
+
+#solutions {
+    background: rgba(255, 255, 255, 0.9);
+}
+
+#solutions article {
+    border-left: 6px solid #4caf50;
+}
+
+
+/* =========================
+   BENEFITS SECTION
+   ========================= */
+
+#benefits {
+    background: rgba(232, 245, 224, 0.9);
+}
+
+#benefits article {
+    text-align: left;
+    max-width: 650px;
+}
+
+#benefits ul {
+    list-style: none;
+}
+
+#benefits li {
+    padding: 10px 0;
+    font-size: 17px;
+}
+
+#benefits li::before {
+    content: "✓ ";
+    color: #2e7d32;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+
+/* =========================
+   CONTACT SECTION
+   ========================= */
+
+#contact {
+    background:
+        linear-gradient(
+            rgba(27, 94, 32, 0.9),
+            rgba(46, 125, 50, 0.9)
+        );
+
+    color: white;
+}
+
+#contact h2 {
+    color: white;
+}
+
+#contact article {
+    background: rgba(255, 255, 255, 0.12);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+#contact article p {
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   FOOTER
+   ========================= */
+
+footer {
+    background: #12351d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+   ========================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+}
